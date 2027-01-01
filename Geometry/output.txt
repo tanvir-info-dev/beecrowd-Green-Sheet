@@ -1,4 +1,3 @@
-S
-N
-N
-N
+Pizza 1 fits on the table.
+Pizza 2 does not fits on the table.
+Pizza 3 fits on the table.
